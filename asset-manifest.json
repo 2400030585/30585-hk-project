@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/30585-hk-project/static/css/main.4721d65c.css",
+    "main.js": "/30585-hk-project/static/js/main.ff0f54c7.js",
+    "static/js/453.293ec97a.chunk.js": "/30585-hk-project/static/js/453.293ec97a.chunk.js",
+    "index.html": "/30585-hk-project/index.html",
+    "main.4721d65c.css.map": "/30585-hk-project/static/css/main.4721d65c.css.map",
+    "main.ff0f54c7.js.map": "/30585-hk-project/static/js/main.ff0f54c7.js.map",
+    "453.293ec97a.chunk.js.map": "/30585-hk-project/static/js/453.293ec97a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4721d65c.css",
+    "static/js/main.ff0f54c7.js"
+  ]
+}
